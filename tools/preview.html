@@ -1,0 +1,49 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>TERMLINK preview</title>
+<style>
+  body { margin:0; font:14px/1.5 -apple-system,system-ui,sans-serif; background:#0d1117; color:#e6edf3; }
+  .bar { position:sticky; top:0; display:flex; gap:12px; padding:10px 16px; background:#161b22;
+         border-bottom:1px solid #30363d; z-index:9; align-items:center; }
+  button { background:#21262d; color:#e6edf3; border:1px solid #30363d; border-radius:6px;
+           padding:5px 12px; cursor:pointer; font:inherit; }
+  .wrap { max-width:892px; margin:0 auto; padding:24px 16px 80px; }
+  img { max-width:100%; vertical-align:top; }
+  p { text-align:center; }
+  .cards img { margin:4px 2px; }
+  body.light { background:#fff; color:#1f2328; }
+  body.light .bar { background:#f6f8fa; border-color:#d1d9e0; }
+  body.light button { background:#f6f8fa; color:#1f2328; border-color:#d1d9e0; }
+  .narrow .wrap { max-width:420px; }
+</style>
+<div class="bar">
+  <button onclick="document.body.classList.toggle('light')">theme</button>
+  <button onclick="document.body.classList.toggle('narrow')">narrow</button>
+  <button onclick="location.reload()">replay</button>
+  <span id="w"></span>
+</div>
+<div class="wrap">
+  <p><img src="../assets/01-boot.svg" width="900" alt="boot"></p>
+  <p>
+    <img src="../assets/nav-archive.svg" width="180" alt="archive">
+    <img src="../assets/nav-aptitude.svg" width="180" alt="aptitude">
+    <img src="../assets/nav-termlink.svg" width="180" alt="termlink">
+    <img src="../assets/nav-transmit.svg" width="180" alt="transmit">
+  </p>
+  <p><img src="../assets/02-special.svg" width="900" alt="special"></p>
+  <p class="cards">
+    <img src="../assets/card-asahi-m5.svg" width="424" alt="">
+    <img src="../assets/card-netrunner.svg" width="424" alt="">
+    <img src="../assets/card-sector-zero.svg" width="424" alt="">
+    <img src="../assets/card-ascent-1004.svg" width="424" alt="">
+    <img src="../assets/card-arete.svg" width="424" alt="">
+    <img src="../assets/card-sentaxic-log.svg" width="424" alt="">
+  </p>
+  <p><img src="../assets/05-termlink.svg" width="900" alt="termlink"></p>
+  <p><img src="../assets/06-footer.svg" width="900" alt="footer"></p>
+</div>
+<script>
+  const w = document.getElementById('w');
+  const upd = () => w.textContent = document.querySelector('.wrap').clientWidth + 'px column';
+  addEventListener('resize', upd); upd();
+</script>
