@@ -18,14 +18,14 @@
 ## DATA ARCHIVE
 
 <p align="center">
-  <a href="https://github.com/sentaxic/asahi-m5"><img src="assets/card-asahi-m5.svg" width="424" alt="ASAHI-M5 — Linux bring-up for the Apple M5 (T8142) MacBook Air. SoC map, m1n1, device tree. Python, ARM64, unofficial. Active."></a>
-  <a href="https://github.com/sentaxic/netrunner"><img src="assets/card-netrunner.svg" width="424" alt="NETRUNNER — 2D cyberpunk RPG where the battles are a real Linux shell. JavaScript, CheerpX, canvas. Active."></a>
+  <a href="https://github.com/sentaxic/asahi-m5"><img src="assets/card-asahi-m5.svg" width="410" alt="ASAHI-M5 — Linux bring-up for the Apple M5 (T8142) MacBook Air. SoC map, m1n1, device tree. Python, ARM64, unofficial. Active."></a>
+  <a href="https://github.com/sentaxic/netrunner"><img src="assets/card-netrunner.svg" width="410" alt="NETRUNNER — 2D cyberpunk RPG where the battles are a real Linux shell. JavaScript, CheerpX, canvas. Active."></a>
   <br>
-  <img src="assets/card-sector-zero.svg" width="424" alt="SECTOR-ZERO — teaches real code by running it; the engine judges whether your code works. Python, Godot. In development.">
-  <a href="https://github.com/sentaxic/ascent-1004"><img src="assets/card-ascent-1004.svg" width="424" alt="ASCENT-1004 — terminal-styled public progress log for a multi-year mission arc. Next.js, Appwrite, GSAP. Active."></a>
+  <img src="assets/card-sector-zero.svg" width="410" alt="SECTOR-ZERO — teaches real code by running it; the engine judges whether your code works. Python, Godot. In development.">
+  <a href="https://github.com/sentaxic/ascent-1004"><img src="assets/card-ascent-1004.svg" width="410" alt="ASCENT-1004 — terminal-styled public progress log for a multi-year mission arc. Next.js, Appwrite, GSAP. Active."></a>
   <br>
-  <img src="assets/card-arete.svg" width="424" alt="ARETE — an immersive focus dashboard with a water-morph timer and live-synthesized ambience. React, TypeScript, Web Audio. In development.">
-  <img src="assets/card-sentaxic-log.svg" width="424" alt="SENTAXIC.LOG — terminal and Hyprland aesthetic blog behind a CRT boot sequence and an admin console. Next.js, TypeScript. Private.">
+  <img src="assets/card-arete.svg" width="410" alt="ARETE — an immersive focus dashboard with a water-morph timer and live-synthesized ambience. React, TypeScript, Web Audio. In development.">
+  <img src="assets/card-sentaxic-log.svg" width="410" alt="SENTAXIC.LOG — terminal and Hyprland aesthetic blog behind a CRT boot sequence and an admin console. Next.js, TypeScript. Private.">
 </p>
 
 <details>
